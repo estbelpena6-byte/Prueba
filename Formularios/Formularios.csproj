@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1607D490-94D8-4EEE-97CB-96EC03E7E13C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Formularios</RootNamespace>
+    <AssemblyName>Formularios</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Formularios\BuscarFraccionaria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\BuscarFraccionaria.Designer.cs">
+      <DependentUpon>BuscarFraccionaria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Calculadora2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Calculadora2.Designer.cs">
+      <DependentUpon>Calculadora2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\CalculadoraBasica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\CalculadoraBasica.Designer.cs">
+      <DependentUpon>CalculadoraBasica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\CalcularAreaTriangulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\CalcularAreaTriangulo.Designer.cs">
+      <DependentUpon>CalcularAreaTriangulo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\CalcularHipotenusa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\CalcularHipotenusa.Designer.cs">
+      <DependentUpon>CalcularHipotenusa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\CalcularNumDes8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\CalcularNumDes8.Designer.cs">
+      <DependentUpon>CalcularNumDes8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Circuferencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Circuferencia.Designer.cs">
+      <DependentUpon>Circuferencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\ClasificaciónDeporte.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\ClasificaciónDeporte.Designer.cs">
+      <DependentUpon>ClasificaciónDeporte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\ConsumosRestaurante.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\ConsumosRestaurante.Designer.cs">
+      <DependentUpon>ConsumosRestaurante.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\ControladorIngresos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\ControladorIngresos.Designer.cs">
+      <DependentUpon>ControladorIngresos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\CuboRaizCuadrada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\CuboRaizCuadrada.Designer.cs">
+      <DependentUpon>CuboRaizCuadrada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\EcuacionesCuadraticas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\EcuacionesCuadraticas.Designer.cs">
+      <DependentUpon>EcuacionesCuadraticas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\EscribirVocal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\EscribirVocal.Designer.cs">
+      <DependentUpon>EscribirVocal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\FactorialNum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FactorialNum.Designer.cs">
+      <DependentUpon>FactorialNum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\FormularioNotas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FormularioNotas.Designer.cs">
+      <DependentUpon>FormularioNotas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\ImpuestoBruto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\ImpuestoBruto.Designer.cs">
+      <DependentUpon>ImpuestoBruto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Media100Num.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Media100Num.Designer.cs">
+      <DependentUpon>Media100Num.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Num50ParesPositivosN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Num50ParesPositivosN.Designer.cs">
+      <DependentUpon>Num50ParesPositivosN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\PagoHorasTrabajadas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\PagoHorasTrabajadas.Designer.cs">
+      <DependentUpon>PagoHorasTrabajadas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\PromedioAprobaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\PromedioAprobaciones.Designer.cs">
+      <DependentUpon>PromedioAprobaciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Suma20-400.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Suma20-400.Designer.cs">
+      <DependentUpon>Suma20-400.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\SumaDigitos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\SumaDigitos.Designer.cs">
+      <DependentUpon>SumaDigitos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\SumaSalarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\SumaSalarios.Designer.cs">
+      <DependentUpon>SumaSalarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\SumaNumNaturales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\SumaNumNaturales.Designer.cs">
+      <DependentUpon>SumaNumNaturales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\MinutosDias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\MinutosDias.Designer.cs">
+      <DependentUpon>MinutosDias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\FormDescuentoBasico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FormDescuentoBasico.Designer.cs">
+      <DependentUpon>FormDescuentoBasico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\SegundoA_Minutos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\.Designer.cs">
+      <DependentUpon>SegundoA_Minutos.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FormDescuentoSueldo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FormDescuentoSueldo.Designer.cs">
+      <DependentUpon>FormDescuentoSueldo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\FormHorasExtras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FormHorasExtras.Designer.cs">
+      <DependentUpon>FormHorasExtras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Formularios\FormDescuentoBasico.resx">
+      <DependentUpon>FormDescuentoBasico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\FormDescuentoSueldo.resx">
+      <DependentUpon>FormDescuentoSueldo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\FormHorasExtras.resx">
+      <DependentUpon>FormHorasExtras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\MinutosDias.resx">
+      <DependentUpon>MinutosDias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\PagoHorasTrabajadas.resx">
+      <DependentUpon>PagoHorasTrabajadas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\PromedioAprobaciones.resx">
+      <DependentUpon>PromedioAprobaciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\SegundoA_Minutos.resx">
+      <DependentUpon>SegundoA_Minutos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\SumaDigitos.resx">
+      <DependentUpon>SumaDigitos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\SumaNumNaturales.resx">
+      <DependentUpon>SumaNumNaturales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\SumaSalarios.resx">
+      <DependentUpon>SumaSalarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
