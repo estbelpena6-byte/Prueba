@@ -16,5 +16,23 @@ namespace Formularios.formularios
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            double pi, radio, area, longitud, volumen;
+
+            pi = 3.14;
+
+            radio = double.Parse(textBox1.Text);
+
+            longitud = 2 * pi * radio;
+            textBox2.Text = longitud.ToString();
+
+            area = Math.Round(pi * Math.Pow(radio, 2), 2);
+            textBox3.Text = area.ToString();
+
+            volumen = Math.Round((4 / 3) * pi * Math.Pow(radio, 3), 2);
+            textBox4.Text = volumen.ToString();
+        }
     }
 }

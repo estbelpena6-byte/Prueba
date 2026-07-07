@@ -16,5 +16,18 @@ namespace Formularios.formularios
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            double ladoA, ladoB, ladoC, SP, areatriangulo;
+            ladoA = double.Parse(textBox1.Text);
+            ladoB = double.Parse(textBox2.Text);
+            ladoC = double.Parse(textBox3.Text);
+
+            SP = (ladoA + ladoB + ladoC) / 2;
+
+            areatriangulo = Math.Sqrt(SP * (SP - ladoA) * (SP - ladoB) * (SP - ladoC));
+            textBox4.Text = areatriangulo.ToString("N2");
+        }
     }
 }

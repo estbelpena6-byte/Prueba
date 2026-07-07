@@ -94,6 +94,12 @@
     <Compile Include="Formularios\ClasificaciónDeporte.Designer.cs">
       <DependentUpon>ClasificaciónDeporte.cs</DependentUpon>
     </Compile>
+    <Compile Include="Formularios\compañiacajas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\compañiacajas.Designer.cs">
+      <DependentUpon>compañiacajas.cs</DependentUpon>
+    </Compile>
     <Compile Include="Formularios\ConsumosRestaurante.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -148,6 +154,12 @@
     <Compile Include="Formularios\Media100Num.Designer.cs">
       <DependentUpon>Media100Num.cs</DependentUpon>
     </Compile>
+    <Compile Include="Formularios\Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
     <Compile Include="Formularios\Num50ParesPositivosN.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -196,12 +208,6 @@
     <Compile Include="Formularios\MinutosDias.Designer.cs">
       <DependentUpon>MinutosDias.cs</DependentUpon>
     </Compile>
-    <Compile Include="Formularios\Menu.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Formularios\Menu.Designer.cs">
-      <DependentUpon>Menu.cs</DependentUpon>
-    </Compile>
     <Compile Include="Formularios\FormDescuentoBasico.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -227,13 +233,62 @@
     <Compile Include="Formularios\FormHorasExtras.Designer.cs">
       <DependentUpon>FormHorasExtras.cs</DependentUpon>
     </Compile>
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.8.AssemblyAttributes.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Formularios\BuscarFraccionaria.resx">
+      <DependentUpon>BuscarFraccionaria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Calculadora2.resx">
+      <DependentUpon>Calculadora2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\CalculadoraBasica.resx">
+      <DependentUpon>CalculadoraBasica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\CalcularAreaTriangulo.resx">
+      <DependentUpon>CalcularAreaTriangulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\CalcularHipotenusa.resx">
+      <DependentUpon>CalcularHipotenusa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\CalcularNumDes8.resx">
+      <DependentUpon>CalcularNumDes8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Circuferencia.resx">
+      <DependentUpon>Circuferencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\ClasificaciónDeporte.resx">
+      <DependentUpon>ClasificaciónDeporte.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\compañiacajas.resx">
+      <DependentUpon>compañiacajas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\ConsumosRestaurante.resx">
+      <DependentUpon>ConsumosRestaurante.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\ControladorIngresos.resx">
+      <DependentUpon>ControladorIngresos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\CuboRaizCuadrada.resx">
+      <DependentUpon>CuboRaizCuadrada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\EcuacionesCuadraticas.resx">
+      <DependentUpon>EcuacionesCuadraticas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\EscribirVocal.resx">
+      <DependentUpon>EscribirVocal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\FactorialNum.resx">
+      <DependentUpon>FactorialNum.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Formularios\FormDescuentoBasico.resx">
       <DependentUpon>FormDescuentoBasico.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Formularios\Menu.resx">
-      <DependentUpon>Menu.cs</DependentUpon>
+    <EmbeddedResource Include="Formularios\FormularioNotas.resx">
+      <DependentUpon>FormularioNotas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\ImpuestoBruto.resx">
+      <DependentUpon>ImpuestoBruto.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Formularios\FormDescuentoSueldo.resx">
       <DependentUpon>FormDescuentoSueldo.cs</DependentUpon>
@@ -241,8 +296,17 @@
     <EmbeddedResource Include="Formularios\FormHorasExtras.resx">
       <DependentUpon>FormHorasExtras.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Media100Num.resx">
+      <DependentUpon>Media100Num.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Formularios\MinutosDias.resx">
       <DependentUpon>MinutosDias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Num50ParesPositivosN.resx">
+      <DependentUpon>Num50ParesPositivosN.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Formularios\PagoHorasTrabajadas.resx">
       <DependentUpon>PagoHorasTrabajadas.cs</DependentUpon>
@@ -252,6 +316,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Formularios\SegundoA_Minutos.resx">
       <DependentUpon>SegundoA_Minutos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Suma20-400.resx">
+      <DependentUpon>Suma20-400.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Formularios\SumaDigitos.resx">
       <DependentUpon>SumaDigitos.cs</DependentUpon>
@@ -271,6 +338,7 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <None Include="bin\Debug\Formularios.exe.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -283,6 +351,10 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\Formularios.exe" />
+    <Content Include="bin\Debug\Formularios.pdb" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -16,5 +16,29 @@ namespace Formularios.formularios
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            listBox1.Items.Clear();
+
+            int suma = 0;
+
+            long producto = 1;
+
+            
+            for (int x = 20; x <= 30; x = x + 2)
+            {
+                
+                listBox1.Items.Add(x);
+
+                suma = suma + x;
+                producto = producto * x;
+            }
+
+            
+            label1.Text = "La suma es: " + suma;
+            label2.Text = "El producto es: " + producto.ToString("N0");
+        }
     }
+    
 }

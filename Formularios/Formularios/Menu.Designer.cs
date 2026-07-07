@@ -65,6 +65,7 @@ namespace Formularios.formularios
             this.calcularNumeroEnterosDesdeEl8ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.formularioDeNotasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.compañiaDeCajasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -77,7 +78,7 @@ namespace Formularios.formularios
             this.categoria3ToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(403, 28);
+            this.menuStrip1.Size = new System.Drawing.Size(403, 30);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             this.menuStrip1.ItemClicked += new System.Windows.Forms.ToolStripItemClickedEventHandler(this.menuStrip1_ItemClicked);
@@ -96,7 +97,7 @@ namespace Formularios.formularios
             this.promedioYAprobacionesToolStripMenuItem,
             this.sumaDeDigitosToolStripMenuItem});
             this.categoria1ToolStripMenuItem.Name = "categoria1ToolStripMenuItem";
-            this.categoria1ToolStripMenuItem.Size = new System.Drawing.Size(98, 24);
+            this.categoria1ToolStripMenuItem.Size = new System.Drawing.Size(98, 26);
             this.categoria1ToolStripMenuItem.Text = "categoria 1";
             // 
             // horasExtrasToolStripMenuItem
@@ -183,7 +184,7 @@ namespace Formularios.formularios
             this.clasificacionSegunDeporteToolStripMenuItem,
             this.controladorDeIngresosConClavesToolStripMenuItem});
             this.categoria2ToolStripMenuItem.Name = "categoria2ToolStripMenuItem";
-            this.categoria2ToolStripMenuItem.Size = new System.Drawing.Size(98, 24);
+            this.categoria2ToolStripMenuItem.Size = new System.Drawing.Size(98, 26);
             this.categoria2ToolStripMenuItem.Text = "categoria 2";
             // 
             // impuestoBrutoSobreCompraToolStripMenuItem
@@ -267,10 +268,12 @@ namespace Formularios.formularios
             this.longitudDeCircunferenciaToolStripMenuItem,
             this.consumosEnRestauranteToolStripMenuItem,
             this.calcularNumeroEnterosDesdeEl8ToolStripMenuItem,
-            this.formularioDeNotasToolStripMenuItem});
+            this.formularioDeNotasToolStripMenuItem,
+            this.compañiaDeCajasToolStripMenuItem});
             this.categoria3ToolStripMenuItem.Name = "categoria3ToolStripMenuItem";
-            this.categoria3ToolStripMenuItem.Size = new System.Drawing.Size(98, 24);
+            this.categoria3ToolStripMenuItem.Size = new System.Drawing.Size(98, 26);
             this.categoria3ToolStripMenuItem.Text = "categoria 3";
+            this.categoria3ToolStripMenuItem.Click += new System.EventHandler(this.categoria3ToolStripMenuItem_Click);
             // 
             // calculadoraBasicaToolStripMenuItem
             // 
@@ -341,6 +344,13 @@ namespace Formularios.formularios
             this.contextMenuStrip1.Name = "contextMenuStrip1";
             this.contextMenuStrip1.Size = new System.Drawing.Size(61, 4);
             // 
+            // compañiaDeCajasToolStripMenuItem
+            // 
+            this.compañiaDeCajasToolStripMenuItem.Name = "compañiaDeCajasToolStripMenuItem";
+            this.compañiaDeCajasToolStripMenuItem.Size = new System.Drawing.Size(323, 26);
+            this.compañiaDeCajasToolStripMenuItem.Text = "compañia de cajas";
+            this.compañiaDeCajasToolStripMenuItem.Click += new System.EventHandler(this.compañiaDeCajasToolStripMenuItem_Click);
+            // 
             // Menu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -394,6 +404,7 @@ namespace Formularios.formularios
         private System.Windows.Forms.ToolStripMenuItem clasificacionSegunDeporteToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem formularioDeNotasToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem controladorDeIngresosConClavesToolStripMenuItem;
+        private ToolStripMenuItem compañiaDeCajasToolStripMenuItem;
     }
 }
 

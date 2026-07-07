@@ -16,5 +16,17 @@ namespace Formularios.formularios
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            double numero, pf;
+            
+            numero = double.Parse(textBox1.Text);
+            pf = Math.Truncate(numero);
+            if (numero == pf)
+                MessageBox.Show("no tiene parte fraccionaria");
+            else
+                MessageBox.Show("tiene parte fraccionaria");
+        }
     }
 }

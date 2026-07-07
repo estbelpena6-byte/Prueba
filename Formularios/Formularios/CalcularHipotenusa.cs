@@ -16,5 +16,19 @@ namespace Formularios.formularios
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            double catetoa, catetob, hipotenusa;
+
+            catetoa = double.Parse(textBox1.Text);
+            catetob = double.Parse(textBox2.Text);
+
+            hipotenusa = Math.Round(Math.Pow(Math.Pow(catetoa, 2) + Math.Pow(catetob, 2),0.5), 2);
+
+            textBox3.Text = hipotenusa.ToString();
+        }
+        
+        
     }
 }

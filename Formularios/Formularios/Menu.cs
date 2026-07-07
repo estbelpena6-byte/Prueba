@@ -224,5 +224,17 @@ namespace Formularios.formularios
             frm.Show();
             MessageBox.Show("Bienvenido al formulario de Notas");
         }
+
+        private void categoria3ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void compañiaDeCajasToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            compañiacajas frm = new compañiacajas();
+            frm.Show();
+            MessageBox.Show("Bienvenido al formulario de Notas");
+        }
     }
 }

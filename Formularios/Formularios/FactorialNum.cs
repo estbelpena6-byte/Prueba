@@ -16,5 +16,30 @@ namespace Formularios.formularios
         {
             InitializeComponent();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FactorialNum_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            int numero, factorial, i;
+            
+            numero = int.Parse(textBox1.Text);
+            factorial = 1;
+
+            for (i = 1; i <= numero; i++) { 
+                factorial = factorial * i; //factorial *= 1
+            }
+            textBox2.Text = numero.ToString();
+            textBox3.Text = factorial.ToString();
+
+        }
     }
 }
